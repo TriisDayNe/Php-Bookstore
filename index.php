@@ -27,7 +27,7 @@ $books = [
     </style>
 </head>
 <body>
-    <header><h1>Php-Bookstore</h1><small>Version 1.0</small></header>
+    <header><h1>Php-Bookstore</h1><small>Version 2.0</small></header>
     <section>
         <table>
             <thead><tr><th>Tên sách</th><th>Tác giả</th><th>Giá bán</th></tr></thead>
